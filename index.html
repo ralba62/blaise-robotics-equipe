@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notre équipe · Blaise Robotics</title>
+<link rel="icon" href="logo-blaise-robotics.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Orbitron:wght@800&family=Bungee&family=Black+Ops+One&family=Audiowide&family=Press+Start+2P&family=Permanent+Marker&family=Righteous&family=Bangers&display=swap">
+<style>
+:root{
+  --navy:#0B3C8C; --navy-soft:#E3EAF7; --teal:#5FA897; --teal-soft:#E2F1ED;
+  --bg:#EEF3F8; --surface:#FFFFFF; --surface-2:#F5F8FB; --ink:#13202F; --muted:#56687C; --line:#D3DCE6;
+  --ok:#1C7F3A; --ok-soft:#DDF2E3; --ko:#BF2D38; --ko-soft:#FADFE1; --warn:#9A5B00; --warn-soft:#FDF0D9;
+  --f-display:"Chakra Petch","Segoe UI",system-ui,sans-serif;
+  --f-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0; font-family:var(--f-body); font-size:17px; line-height:1.55; color:var(--ink); background:var(--bg); min-height:100vh}
+h1,h2,h3,h4{font-family:var(--f-display); line-height:1.15; margin:0 0 .4em; letter-spacing:-.01em}
+h2{font-size:28px; color:var(--navy)} h3{font-size:19px} h4{font-size:16px}
+p{margin:0 0 .7em}
+button,input,select,textarea{font:inherit; color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal); outline-offset:2px; border-radius:8px}
+a{color:var(--navy)}
+input[type=text],textarea{border:1px solid var(--line); border-radius:10px; padding:8px 11px; background:var(--surface-2); width:100%; font-size:16px}
+textarea{min-height:80px; resize:vertical}
+label.ck{display:flex; gap:10px; align-items:flex-start; cursor:pointer; padding:6px 0}
+label.ck input{width:20px; height:20px; margin-top:3px; flex:none; accent-color:var(--navy)}
+.muted{color:var(--muted)} .small{font-size:14px}
+
+/* ---------- en-tête ---------- */
+.top{background:var(--surface); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:20}
+.top-in{max-width:1240px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+.top img{height:58px; width:auto; border-radius:6px}
+.top .tt{flex:1; min-width:240px}
+.top .tt b{display:block; font-family:var(--f-display); font-size:22px; color:var(--navy); line-height:1.1}
+.top .tt span{color:var(--muted); font-size:14px}
+.teamname{font-family:var(--f-display); font-size:18px; color:var(--ink); background:var(--teal-soft); border-radius:10px; padding:6px 12px; max-width:280px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.teamname:empty{display:none}
+.toplinks{display:flex; gap:8px; font-size:14px; flex-wrap:wrap}
+.toplinks a,.toplinks label{text-decoration:none; padding:7px 11px; border-radius:10px; border:1px solid var(--line); background:var(--surface-2); color:var(--navy); cursor:pointer}
+.toplinks a:hover,.toplinks label:hover{border-color:var(--navy)}
+
+/* ---------- étapes ---------- */
+.steps{max-width:1240px; margin:18px auto 0; padding:0 20px; display:grid; grid-template-columns:repeat(6,1fr); gap:8px}
+.steps button{display:flex; align-items:center; gap:9px; text-align:left; padding:9px 10px; border-radius:var(--radius); border:2px solid var(--line); background:var(--surface)}
+.steps .n{flex:none; width:32px; height:32px; border-radius:50%; display:grid; place-items:center; font-family:var(--f-display); font-weight:700; background:var(--navy-soft); color:var(--navy)}
+.steps .l{font-weight:700; line-height:1.15; font-size:15.5px} .steps .s{display:block; font-weight:400; font-size:12.5px; color:var(--muted)}
+.steps button[aria-current="step"]{border-color:var(--navy); box-shadow:0 6px 18px -10px rgba(11,60,140,.6)}
+.steps button.done .n{background:var(--ok); color:#fff}
+@media (max-width:980px){ .steps{grid-template-columns:repeat(3,1fr)} }
+
+main{max-width:1240px; margin:0 auto; padding:22px 20px 120px}
+.intro{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:18px 22px; margin-bottom:18px}
+.intro .lead{font-size:18px}
+.tips{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-top:12px}
+.tip{border-radius:12px; padding:12px 14px; font-size:15.5px; background:var(--navy-soft); border-left:5px solid var(--navy)}
+.tip b{display:block; font-family:var(--f-display); font-size:16px; margin-bottom:2px}
+.tip.priv{background:var(--teal-soft); border-left-color:var(--teal)}
+.tip.warn{background:var(--warn-soft); border-left-color:var(--warn)}
+.panel{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:18px 20px; margin-bottom:18px}
+.panel > h3{display:flex; align-items:center; gap:10px}
+.panel > h3 .num{width:28px; height:28px; border-radius:50%; background:var(--navy); color:#fff; display:grid; place-items:center; font-size:15px; flex:none}
+.row{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+@media (max-width:860px){ .grid2{grid-template-columns:1fr} }
+
+.btn{border:2px solid var(--navy); background:var(--navy); color:#fff; border-radius:12px; padding:8px 15px; font-weight:700; font-size:15.5px}
+.btn.ghost{background:var(--surface); color:var(--navy)}
+.btn.sm{padding:5px 10px; font-size:14px; border-radius:10px}
+.btn.danger{border-color:var(--ko); color:var(--ko); background:var(--surface)}
+.btn:disabled{opacity:.4; cursor:not-allowed}
+.chips{display:flex; flex-wrap:wrap; gap:7px}
+.chip{border:2px solid var(--line); background:var(--surface); border-radius:20px; padding:4px 12px; font-size:15px}
+.chip:hover{border-color:var(--navy)}
+.chip[aria-pressed="true"]{background:var(--navy); color:#fff; border-color:var(--navy)}
+.chip.mine{border-style:dashed}
+
+/* ---------- étape 1 : membres ---------- */
+.members{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:14px}
+.mcard{background:var(--surface); border:2px solid var(--line); border-radius:var(--radius); padding:14px; display:flex; flex-direction:column; align-items:center; gap:8px; position:relative}
+.mcard .del{position:absolute; top:8px; right:8px; border:0; background:none; color:var(--muted); font-size:18px}
+.mcard .del:hover{color:var(--ko)}
+.face{width:120px; height:120px; border-radius:50%; object-fit:cover; background:var(--surface-2); border:4px solid var(--navy-soft)}
+.mcard input[type=text]{text-align:center; font-weight:700}
+.swatches{display:flex; gap:5px; flex-wrap:wrap; justify-content:center}
+.sw{width:22px; height:22px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 1px var(--line); padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px var(--navy)}
+.faces{display:flex; gap:4px}
+.faces button{width:38px; height:38px; padding:2px; border-radius:50%; border:2px solid var(--line); background:var(--surface)}
+.faces button[aria-pressed="true"]{border-color:var(--navy)}
+.faces img{width:100%; height:100%}
+.addcard{border:2px dashed var(--line); background:var(--surface-2); border-radius:var(--radius); min-height:220px; display:grid; place-items:center; text-align:center; color:var(--navy); font-weight:700; font-size:17px}
+.addcard:disabled{color:var(--muted); cursor:not-allowed}
+.groupph{width:100%; max-width:480px; aspect-ratio:16/9; object-fit:cover; border-radius:12px; background:var(--surface-2); border:2px dashed var(--line); display:grid; place-items:center; color:var(--muted)}
+
+/* ---------- étape 2 : nom ---------- */
+.theme{margin-bottom:10px} .theme h4{color:var(--muted); font-size:14px; margin:0 0 5px}
+.props{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:8px}
+.prop{display:flex; justify-content:space-between; align-items:center; gap:8px; border:2px solid var(--line); border-radius:12px; padding:8px 12px; background:var(--surface); font-family:var(--f-display); font-size:18px; font-weight:600; text-align:left}
+.prop:hover{border-color:var(--navy)}
+.prop.fav{border-color:#C2185B; background:#FCE8F0}
+.vote{border-collapse:collapse; width:100%; font-size:15.5px}
+.vote th,.vote td{border-bottom:1px solid var(--line); padding:7px 8px; text-align:center}
+.vote th:first-child,.vote td:first-child{text-align:left}
+.vote td.nm{font-family:var(--f-display); font-weight:600; font-size:17px}
+.vote input{width:20px; height:20px; accent-color:#C2185B}
+.vote .score{font-weight:700; color:#C2185B}
+.vote tr.lead td{background:#FCE8F0}
+.bigname{font-family:var(--f-display); font-size:22px !important; font-weight:700; color:var(--navy)}
+
+/* ---------- étape 3 : chef ---------- */
+.pick{display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px}
+.pick button{border:2px solid var(--line); background:var(--surface); border-radius:var(--radius); padding:12px; display:flex; flex-direction:column; align-items:center; gap:6px; font-weight:700}
+.pick button img{width:80px; height:80px; border-radius:50%; object-fit:cover}
+.pick button[aria-pressed="true"]{border-color:var(--navy); background:var(--navy-soft); box-shadow:0 0 0 3px var(--navy)}
+.crown{font-size:13px; color:var(--navy); font-weight:700}
+
+/* ---------- étape 4 : rôles ---------- */
+.subtabs{display:flex; gap:6px; margin-bottom:16px; flex-wrap:wrap}
+.subtabs button{border:2px solid var(--line); background:var(--surface); border-radius:12px; padding:8px 14px; font-weight:700}
+.subtabs button[aria-current="page"]{border-color:var(--navy); background:var(--navy); color:#fff}
+.rolecards{display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:14px}
+.rc{background:var(--surface); border:2px solid var(--c); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column}
+.rc header{background:var(--c); color:#fff; padding:9px 14px; font-family:var(--f-display); font-size:19px; font-weight:700}
+.rc .body{padding:10px 14px 12px; font-size:15.5px; flex:1}
+.rc h5{font-family:var(--f-display); font-size:14px; color:var(--c); margin:8px 0 2px; text-transform:uppercase; letter-spacing:.03em}
+.rc ul{margin:0; padding-left:20px}
+.rc .tags{display:flex; flex-wrap:wrap; gap:5px; margin-top:4px}
+.rc .tags span{font-size:13px; border-radius:20px; padding:1px 9px; background:color-mix(in srgb, var(--c) 14%, #fff); color:var(--c); font-weight:700}
+.rc details{margin-top:8px; font-size:14.5px} .rc summary{cursor:pointer; color:var(--muted)}
+.rc blockquote{margin:6px 0 0; padding:6px 10px; border-left:4px solid var(--c); background:var(--surface-2); font-style:italic}
+.rc .who{border-top:1px solid var(--line); padding:7px 14px; font-size:14px; color:var(--muted); background:var(--surface-2)}
+.qwho{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px}
+.qwho button{display:flex; align-items:center; gap:8px; border:2px solid var(--line); background:var(--surface); border-radius:30px; padding:4px 14px 4px 4px; font-weight:700}
+.qwho button img{width:34px; height:34px; border-radius:50%; object-fit:cover}
+.qwho button[aria-pressed="true"]{border-color:var(--navy); background:var(--navy-soft)}
+.qwho .ok{color:var(--ok)}
+.qq{margin-bottom:14px} .qq p{font-weight:700; margin-bottom:6px}
+.qq .opts{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:6px}
+.qq .opts button{border:2px solid var(--line); background:var(--surface); border-radius:10px; padding:7px 11px; text-align:left; font-size:15.5px}
+.qq .opts button[aria-pressed="true"]{border-color:var(--navy); background:var(--navy); color:#fff}
+.res{display:grid; gap:8px}
+.res .bar1{display:grid; grid-template-columns:230px 1fr 30px; gap:10px; align-items:center; font-size:15px}
+.res .bar1 i{display:block; height:14px; border-radius:8px; background:var(--line); overflow:hidden}
+.res .bar1 i span{display:block; height:100%; background:var(--c)}
+.res .bar1.top b{color:var(--c)}
+.matrix{border-collapse:separate; border-spacing:0; width:100%; font-size:15px}
+.matrix th,.matrix td{border-bottom:1px solid var(--line); padding:6px; text-align:center}
+.matrix thead th{vertical-align:bottom; font-family:var(--f-display)}
+.matrix thead img{width:44px; height:44px; border-radius:50%; object-fit:cover; display:block; margin:0 auto 3px}
+.matrix td.rn{text-align:left; font-weight:700; border-left:6px solid var(--c); padding-left:10px; white-space:nowrap}
+.matrix .cell{width:100%; min-width:96px; min-height:38px; border:2px dashed var(--line); background:var(--surface); border-radius:10px; font-size:14px; font-weight:700; position:relative}
+.matrix .cell:hover{border-color:var(--navy)}
+.matrix .cell.T{background:var(--c); border:2px solid var(--c); color:#fff}
+.matrix .cell.A{border:2px solid var(--c); color:var(--c); background:color-mix(in srgb, var(--c) 10%, #fff)}
+.matrix .cell .star{position:absolute; top:-2px; right:4px; color:#E0A100; font-size:13px}
+.matrix .cell.locked{cursor:not-allowed}
+.matrix tfoot td{font-size:14px; border:0; padding-top:10px}
+.cnt{display:inline-block; border-radius:8px; padding:2px 8px; background:var(--ok-soft); color:var(--ok); font-weight:700}
+.cnt.warn{background:var(--warn-soft); color:var(--warn)} .cnt.ko{background:var(--ko-soft); color:var(--ko)}
+.legend{display:flex; gap:16px; flex-wrap:wrap; font-size:14px; color:var(--muted); margin:10px 0}
+.legend span{display:inline-flex; gap:6px; align-items:center}
+.legend i{display:inline-block; width:26px; height:16px; border-radius:5px}
+.timeline{display:flex; height:30px; border-radius:10px; overflow:hidden; margin:10px 0 14px; border:1px solid var(--line)}
+.timeline div{display:grid; place-items:center; color:#fff; font-size:12.5px; font-weight:700; white-space:nowrap; overflow:hidden; border-right:2px solid #fff}
+.otable{border-collapse:collapse; width:100%; font-size:15.5px}
+.otable th,.otable td{border-bottom:1px solid var(--line); padding:8px; text-align:left; vertical-align:top}
+.otable th{font-family:var(--f-display); color:var(--muted); font-size:14px}
+.otable td.t{width:80px; white-space:nowrap}
+.pill{display:inline-block; border-radius:20px; padding:1px 10px; font-size:13.5px; font-weight:700; color:#fff; background:var(--c); margin:1px 2px}
+.pill.adj{background:#fff; color:var(--c); border:2px solid var(--c); padding:0 8px}
+
+/* ---------- étape 5 : logo ---------- */
+.lg-wrap{display:grid; grid-template-columns:minmax(300px,440px) 1fr; gap:18px; align-items:start}
+@media (max-width:900px){ .lg-wrap{grid-template-columns:1fr} }
+.lg-left{position:sticky; top:92px}
+.lg-tools{display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-bottom:8px}
+.lg-pen{display:inline-flex; gap:4px; align-items:center}
+.lg-dot{width:22px; height:22px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 1px var(--line); padding:0}
+.lg-dot[aria-pressed="true"]{box-shadow:0 0 0 3px var(--navy)}
+.lg-stage{position:relative; aspect-ratio:1; border-radius:16px; border:1px solid var(--line); touch-action:none; user-select:none; -webkit-user-select:none; overflow:hidden;
+  background:conic-gradient(#E9EEF4 25%, #fff 0 50%, #E9EEF4 0 75%, #fff 0) 0 0/22px 22px}
+.lg-stage:focus-visible{outline:3px solid var(--teal)}
+.lg-stage svg{width:100%; height:100%; display:block}
+.lg-stage [data-id]{cursor:move}
+.lg-stage.pencil, .lg-stage.pencil [data-id]{cursor:crosshair}
+.lg-sel{position:absolute; border:2px dashed var(--navy); border-radius:6px; pointer-events:none; display:none; box-shadow:0 0 0 1px #fff}
+.lg-guide{position:absolute; pointer-events:none; display:none; background:#E84A8A}
+.lg-guide.v{top:0; bottom:0; left:50%; width:2px} .lg-guide.h{left:0; right:0; top:50%; height:2px}
+.lg-guide.on{display:block}
+.lg-mini{display:flex; align-items:flex-end; gap:14px; margin-top:10px}
+.lg-mini svg,.lg-mini img{background:var(--surface); border-radius:6px}
+.lg-right{padding-top:12px}
+.lg-tabs{display:flex; gap:5px; flex-wrap:wrap; margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid var(--line)}
+.lg-tabs button{border:2px solid var(--line); background:var(--surface); border-radius:10px; padding:6px 11px; font-weight:700; font-size:14.5px}
+.lg-tabs button[aria-current="page"]{border-color:var(--navy); background:var(--navy); color:#fff}
+#lgPanel h4{font-size:15px; color:var(--navy); margin:14px 0 6px}
+.lg-gal{display:grid; grid-template-columns:repeat(auto-fill,minmax(72px,1fr)); gap:6px}
+.lg-gal.sm{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}
+.lg-gal.xs{grid-template-columns:repeat(auto-fill,minmax(40px,1fr)); max-height:150px; overflow:auto; padding:2px}
+.lg-gal button{border:2px solid var(--line); background:var(--surface); border-radius:10px; padding:6px 4px; font-size:12.5px; display:flex; flex-direction:column; align-items:center; gap:3px; line-height:1.1}
+.lg-gal button svg{width:40px; height:40px}
+.lg-gal.xs button{padding:3px} .lg-gal.xs button svg{width:28px; height:28px}
+.lg-gal button:hover,.lg-ch button:hover,.lg-tpl button:hover{border-color:var(--navy)}
+.lg-gal button[aria-pressed="true"],.lg-ch button[aria-pressed="true"],.lg-fonts button[aria-pressed="true"]{border-color:var(--navy); background:var(--navy-soft); box-shadow:0 0 0 2px var(--navy)}
+.lg-tpl{display:grid; grid-template-columns:repeat(auto-fill,minmax(128px,1fr)); gap:10px}
+.lg-tpl button{border:2px solid var(--line); background:var(--surface); border-radius:12px; padding:8px; display:flex; flex-direction:column; align-items:center; gap:4px; font-weight:700; font-size:14px}
+.lg-tpl button svg{width:110px; height:110px; border-radius:8px; background:conic-gradient(#F0F3F7 25%, #fff 0 50%, #F0F3F7 0 75%, #fff 0) 0 0/14px 14px}
+.lg-ch{display:flex; flex-wrap:wrap; gap:5px}
+.lg-ch button{border:2px solid var(--line); background:var(--surface); border-radius:9px; padding:4px 10px; font-size:14px}
+.lg-ch button.dz{color:var(--ko); border-color:#EBC3C7}
+.lg-fonts{display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:5px}
+.lg-fonts button{border:2px solid var(--line); background:var(--surface); border-radius:9px; padding:6px 8px; font-size:17px; white-space:nowrap; overflow:hidden}
+.lg-row{display:grid; grid-template-columns:140px 1fr; gap:10px; align-items:center; margin:6px 0}
+.lg-row > label{font-size:14px; color:var(--muted)}
+.lg-sw{display:flex; flex-wrap:wrap; gap:4px; align-items:center}
+.lg-sw button{width:22px; height:22px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 1px #B8C4D1; padding:0}
+.lg-sw button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--navy)}
+.lg-sw button.auto{width:auto; border-radius:11px; padding:0 7px; font-size:12px; background:var(--surface-2); box-shadow:0 0 0 1px var(--line)}
+.lg-sw button.auto[aria-pressed="true"]{box-shadow:0 0 0 2px var(--navy)}
+.lg-sw input[type=color]{width:30px; height:26px; border:1px solid var(--line); border-radius:6px; padding:0; background:none; cursor:pointer}
+.lg-rg{display:flex; gap:10px; align-items:center} .lg-rg input{flex:1; accent-color:var(--navy)} .lg-rg .val{min-width:44px; font-size:14px; color:var(--muted)}
+.lg-elhead{display:flex; flex-direction:column; gap:8px; padding-bottom:8px; border-bottom:1px solid var(--line)}
+.lg-elhead b{display:flex; align-items:center; gap:8px; font-family:var(--f-display); font-size:17px}
+.lg-layers{list-style:none; margin:0; padding:0; display:grid; gap:4px}
+.lg-layers li{display:flex; gap:4px; align-items:center; border:1px solid var(--line); border-radius:10px; padding:3px}
+.lg-layers li.on{border-color:var(--navy); background:var(--navy-soft)}
+.lg-layers li button{border:0; background:none; padding:4px 8px; border-radius:8px}
+.lg-layers li button:hover{background:var(--surface-2)}
+.lg-layers li .nm{flex:1; text-align:left; display:flex; align-items:center; gap:8px}
+.ic{display:inline-grid; place-items:center; width:26px; height:26px; flex:none} .ic svg{width:26px; height:26px} .ic.t{font-family:var(--f-display); font-weight:700; color:var(--navy)}
+
+/* ---------- étape 6 : bilan ---------- */
+.checks{list-style:none; padding:0; margin:0; display:grid; gap:4px}
+.checks li{display:flex; gap:10px; align-items:center; padding:5px 10px; border-radius:10px; font-size:15.5px}
+.checks li.ok{background:var(--ok-soft)} .checks li.ko{background:var(--ko-soft)} .checks li.cs{background:var(--warn-soft)}
+.checks li .i{flex:none; width:24px; text-align:center; font-weight:700}
+.checks li.ok .i{color:var(--ok)} .checks li.ko .i{color:var(--ko)} .checks li.cs .i{color:var(--warn)}
+.checks li button{margin-left:auto}
+#orgCv{width:100%; height:auto; border:1px solid var(--line); border-radius:12px; background:#fff}
+.fiche h3{color:var(--navy); margin-top:14px}
+.snippet{font-family:ui-monospace,Menlo,monospace; font-size:13.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:10px; white-space:pre-wrap; word-break:break-word}
+.printhead{display:none}
+
+/* ---------- barre du bas ---------- */
+.bar{position:fixed; left:0; right:0; bottom:0; z-index:15; background:var(--surface); border-top:1px solid var(--line); box-shadow:0 -8px 24px -18px rgba(0,0,0,.4)}
+.bar-in{max-width:1240px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:14px}
+.prog{flex:none; width:150px; font-size:13px; color:var(--muted)}
+.prog i{display:block; height:8px; border-radius:6px; background:var(--line); margin-top:4px; overflow:hidden}
+.prog i span{display:block; height:100%; background:var(--teal); width:0; transition:width .3s}
+.msg{flex:1; font-size:15.5px; min-height:24px}
+.msg.ok{color:var(--ok); font-weight:700} .msg.hint{color:var(--warn)}
+
+/* ---------- webcam ---------- */
+dialog{border:0; border-radius:18px; padding:20px; max-width:min(680px,94vw); box-shadow:0 20px 60px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(19,32,47,.55)}
+dialog video{width:100%; border-radius:12px; background:#000; transform:scaleX(-1)}
+dialog .row{justify-content:flex-end; margin-top:12px}
+.camerr{color:var(--ko)}
+.camerr:empty{display:none}
+
+@media print{
+  @page{size:A4; margin:10mm}
+  body{background:#fff; font-size:12px}
+  .top,.steps,.bar,.noprint,dialog{display:none !important}
+  main{padding:0; max-width:none}
+  .panel{border:0; padding:0; margin:0 0 8px}
+  .printhead{display:block}
+  #orgCv{border:0; max-height:150mm; width:auto; max-width:100%; display:block; margin:0 auto}
+  .fiche section{break-inside:avoid}
+  .pill,.timeline div,.legend i{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <img src="logo-blaise-robotics.jpg" alt="Logo du concours Blaise Robotics">
+    <div class="tt"><b id="appTitle">Notre équipe</b><span id="appEd"></span></div>
+    <div class="teamname" id="teamName" title="Nom de l'équipe"></div>
+    <div class="toplinks">
+      <a href="#" id="hSave" title="Enregistrer le travail de l'équipe dans un fichier (avec les photos)">💾 Sauvegarder</a>
+      <label title="Reprendre un travail enregistré">📂 Ouvrir<input type="file" id="hLoad" accept=".json,application/json" hidden></label>
+      <a href="#" id="hNew" title="Effacer ce poste pour une autre équipe">🆕 Nouvelle équipe</a>
+      <a id="backLink">← Site</a>
+    </div>
+  </div>
+</header>
+
+<nav class="steps noprint" id="steps" aria-label="Étapes"></nav>
+<main id="view"></main>
+
+<div class="bar" id="bar">
+  <div class="bar-in">
+    <div class="prog"><span id="progTxt"></span><i><span id="progBar"></span></i></div>
+    <div class="msg" id="msg" role="status" aria-live="polite"></div>
+    <button class="btn ghost" id="prevBtn">← Précédent</button>
+    <button class="btn" id="nextBtn">Étape suivante →</button>
+  </div>
+</div>
+
+<dialog id="cam">
+  <h3 id="camT">Prendre une photo</h3>
+  <video id="camV" autoplay playsinline muted></video>
+  <p class="camerr" id="camE"></p>
+  <div class="row"><button class="btn ghost" id="camX">Annuler</button><button class="btn" id="camShot">📸 Prendre la photo</button></div>
+</dialog>
+
+<script src="reglages.js"></script>
+<script src="logo.js"></script>
+<script>
+"use strict";
+const D = window.EQ_DATA;
+const KEY = "blaise-equipe-v1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid = () => Math.random().toString(36).slice(2, 9);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const svgURL = s => "data:image/svg+xml;charset=utf-8," + encodeURIComponent(s);
+const AVC = ["#0B3C8C","#3FA7D6","#5FA897","#2E933C","#F18F01","#D7263D","#E84A8A","#6A4C93"];
+
+/* ================= état ================= */
+const blank = () => ({
+  v:1, step:1, tab4:"fiches", quizM:null,
+  classe:"", membres:[], photoGroupe:null, mixte:false, tous3e:false,
+  nom:{ mots:[], props:[], favoris:[], votes:{}, choisi:"", lien:false }, devise:"",
+  chef:{ id:null, pourquoi:"", accord:{} },
+  roles:{}, custom:[], quiz:{},
+  logo:LOGO.blank()
+});
+let S = load();
+function load(){
+  try{ const o = JSON.parse(localStorage.getItem(KEY)); if (o && o.v === 1) return merge(o); }catch(e){}
+  return blank();
+}
+function merge(o){
+  const b = blank();
+  return Object.assign(b, o, { nom:Object.assign(b.nom, o.nom||{}), chef:Object.assign(b.chef, o.chef||{}), logo:LOGO.migrate(o.logo) });
+}
+let warnedQuota = false;
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch(e){ if (!warnedQuota){ warnedQuota = true; alert("Le navigateur manque de place pour garder les photos. Pensez à cliquer sur « 💾 Sauvegarder » pour ne rien perdre."); } }
+}
+
+/* ================= outils ================= */
+const M = () => S.membres;
+const byId = id => S.membres.find(m => m.id === id);
+const prenom = id => byId(id)?.prenom?.trim() || "?";
+const chef = () => byId(S.chef.id);
+const allRoles = () => [...D.roles, ...S.custom.map(c => ({ ...c, icone:"✳️", couleur:"#546E7A", custom:true, missions:[c.mission].filter(Boolean), livrables:[], pourToi:[], epreuves:[] }))];
+const roleById = id => allRoles().find(r => r.id === id);
+const R = id => (S.roles[id] ||= { t:null, a:null });
+const tit = id => S.roles[id]?.t || null;
+const adj = id => S.roles[id]?.a || null;
+const countT = m => allRoles().filter(r => tit(r.id) === m.id).length;
+const countA = m => allRoles().filter(r => adj(r.id) === m.id).length;
+const limitT = () => Math.max(D.maxRolesPrincipaux, Math.ceil(allRoles().length / Math.max(1, M().length)));
+const teamName = () => S.nom.choisi.trim();
+
+function avatarSVG(av = {}){
+  const c = AVC[av.c || 0] || AVC[0], f = av.f || 0, k = "#13202F";
+  const eyes = [
+    `<circle cx="38" cy="52" r="7" fill="${k}"/><circle cx="62" cy="52" r="7" fill="${k}"/>`,
+    `<rect x="30" y="46" width="14" height="12" rx="2" fill="${k}"/><rect x="56" y="46" width="14" height="12" rx="2" fill="${k}"/>`,
+    `<circle cx="37" cy="52" r="10" fill="none" stroke="${k}" stroke-width="4"/><circle cx="63" cy="52" r="10" fill="none" stroke="${k}" stroke-width="4"/><circle cx="37" cy="52" r="3" fill="${k}"/><circle cx="63" cy="52" r="3" fill="${k}"/>`,
+    `<rect x="28" y="45" width="44" height="14" rx="7" fill="${k}"/><rect x="34" y="49" width="10" height="5" rx="2" fill="${c}"/><rect x="56" y="49" width="10" height="5" rx="2" fill="${c}"/>`];
+  const mouths = [
+    `<path d="M40 68 Q50 76 60 68" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`,
+    `<rect x="38" y="66" width="24" height="7" rx="2" fill="${k}"/>`,
+    `<path d="M38 66 h24 v3 a12 8 0 0 1 -24 0z" fill="${k}"/>`,
+    `<circle cx="50" cy="70" r="4.5" fill="${k}"/>`];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200"><circle cx="50" cy="50" r="50" fill="${c}"/><line x1="50" y1="14" x2="50" y2="26" stroke="#fff" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#fff"/><rect x="20" y="26" width="60" height="56" rx="14" fill="#fff"/><rect x="13" y="44" width="7" height="18" rx="3" fill="#fff"/><rect x="80" y="44" width="7" height="18" rx="3" fill="#fff"/>${eyes[f]}${mouths[f]}</svg>`;
+}
+const faceSrc = m => m?.photo || svgURL(avatarSVG(m?.av));
+
+/* ---------- images (photos, import) ---------- */
+function loadImg(src){ return new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; }); }
+function crop(src, mode){
+  const sw = src.videoWidth || src.naturalWidth || src.width, sh = src.videoHeight || src.naturalHeight || src.height;
+  const cv = document.createElement("canvas"), x = cv.getContext("2d");
+  if (mode === "carre"){
+    const s = Math.min(sw, sh); cv.width = cv.height = 320;
+    x.drawImage(src, (sw - s) / 2, (sh - s) / 2, s, s, 0, 0, 320, 320);
+  } else if (mode === "groupe"){
+    let w = sw, h = sw * 9 / 16; if (h > sh){ h = sh; w = sh * 16 / 9; }
+    cv.width = 960; cv.height = 540;
+    x.drawImage(src, (sw - w) / 2, (sh - h) / 2, w, h, 0, 0, 960, 540);
+  } else {
+    const k = Math.min(1, 600 / Math.max(sw, sh)); cv.width = Math.round(sw * k); cv.height = Math.round(sh * k);
+    x.fillStyle = "#fff"; x.fillRect(0, 0, cv.width, cv.height); x.drawImage(src, 0, 0, cv.width, cv.height);
+  }
+  return cv.toDataURL("image/jpeg", .82);
+}
+async function fileToData(file, mode){
+  const url = URL.createObjectURL(file);
+  try{ return crop(await loadImg(url), mode); } finally { URL.revokeObjectURL(url); }
+}
+function setPhoto(target, data){
+  if (target.type === "m"){ const m = byId(target.id); if (m) m.photo = data; }
+  else if (target.type === "g") S.photoGroupe = data;
+  else if (target.type === "logo"){ S.logo.img = data; S.logo.useImg = true; S.logo.ok = false; }
+  save(); render();
+}
+/* webcam */
+let camTarget = null, camStream = null;
+async function openCam(target, titre){
+  camTarget = target; $("#camT").textContent = titre; $("#camE").textContent = ""; $("#camShot").disabled = true;
+  $("#cam").showModal();
+  try{
+    camStream = await navigator.mediaDevices.getUserMedia({ video:{ facingMode:"user", width:{ ideal:1280 } }, audio:false });
+    $("#camV").srcObject = camStream; $("#camShot").disabled = false;
+  }catch(e){
+    $("#camE").textContent = "La webcam n'est pas accessible sur ce poste (autorisation refusée ou pas de caméra). Utilisez plutôt « 🖼 Importer » avec une photo prise à la tablette.";
+  }
+}
+function closeCam(){ if (camStream) camStream.getTracks().forEach(t => t.stop()); camStream = null; $("#camV").srcObject = null; $("#cam").close(); }
+$("#camX").onclick = closeCam;
+$("#cam").addEventListener("cancel", () => { if (camStream) camStream.getTracks().forEach(t => t.stop()); camStream = null; });
+$("#camShot").onclick = () => {
+  const v = $("#camV"); if (!v.videoWidth) return;
+  // l'aperçu est en miroir : on remet l'image à l'endroit
+  const tmp = document.createElement("canvas"); tmp.width = v.videoWidth; tmp.height = v.videoHeight;
+  const x = tmp.getContext("2d"); x.translate(tmp.width, 0); x.scale(-1, 1); x.drawImage(v, 0, 0);
+  const t = camTarget; const data = crop(tmp, t.type === "g" ? "groupe" : t.type === "logo" ? "fit" : "carre");
+  closeCam(); setPhoto(t, data);
+};
+
+/* ================= vérifications ================= */
+function checks(){
+  const L = [], add = (step, ok, txt, conseil = false) => L.push({ step, ok:!!ok, txt, conseil });
+  const m = M(), n = m.length;
+  add(1, n >= 2, "L'équipe compte au moins 2 élèves");
+  add(1, n <= D.maxMembres, `${D.maxMembres} élèves maximum (règlement)`);
+  add(1, n > 0 && m.every(x => x.prenom.trim()), "Chaque élève a un prénom");
+  add(1, S.tous3e, "Tous les membres sont en 3e (règlement)");
+  add(1, S.mixte, "L'équipe est mixte (règlement)");
+  add(1, S.classe.trim(), "La classe est indiquée", true);
+  add(1, S.photoGroupe, "La photo de groupe est prise", true);
+  add(2, teamName(), "Le nom de l'équipe est choisi");
+  add(2, S.nom.lien, "Le nom est en lien avec le concours (règlement)");
+  add(2, S.devise.trim(), "La devise est écrite");
+  add(3, chef(), "Le chef d'équipe est désigné");
+  add(3, S.chef.pourquoi.trim().length >= 15, "Le choix du chef est expliqué");
+  add(3, n > 0 && m.every(x => S.chef.accord[x.id]), "Tout le monde est d'accord sur le chef");
+  add(4, allRoles().every(r => tit(r.id)), "Chaque rôle a un titulaire");
+  add(4, n > 0 && m.every(x => countT(x) >= 1), "Chaque élève a au moins un rôle principal");
+  add(4, D.roles.every(r => adj(r.id)), "Chaque rôle a un adjoint (remplaçant)", true);
+  add(4, m.every(x => countT(x) <= limitT()), `Charge équilibrée : ${limitT()} rôles principaux au maximum par élève`, true);
+  add(4, n > 0 && m.every(x => S.quiz[x.id] && Object.keys(S.quiz[x.id]).length === D.quiz.length), "Tout le monde a fait le quiz", true);
+  add(5, S.logo.ok, "Le logo est validé (règlement)");
+  return L;
+}
+const stepDone = n => n === 6 ? [1,2,3,4,5].every(stepDone) : checks().filter(c => c.step === n && !c.conseil).every(c => c.ok);
+
+/* ================= navigation ================= */
+const STEPS = [
+  { n:1, l:"Les membres", s:"Qui fait partie de l'équipe ?" },
+  { n:2, l:"Le nom", s:"Nom et devise" },
+  { n:3, l:"Le chef", s:"Choisi d'un commun accord" },
+  { n:4, l:"Les rôles", s:"Qui fait quoi ?" },
+  { n:5, l:"Le logo", s:"L'identité visuelle" },
+  { n:6, l:"Le bilan", s:"Organigramme et fiche" }
+];
+function renderSteps(){
+  $("#steps").innerHTML = STEPS.map(x => `<button data-step="${x.n}" class="${stepDone(x.n) ? "done" : ""}" ${S.step === x.n ? 'aria-current="step"' : ""}>
+    <span class="n">${stepDone(x.n) ? "✓" : x.n}</span><span class="l">${x.l}<span class="s">${x.s}</span></span></button>`).join("");
+}
+$("#steps").addEventListener("click", ev => { const b = ev.target.closest("button[data-step]"); if (b) go(+b.dataset.step); });
+function go(n){ S.step = Math.min(6, Math.max(1, n)); save(); render(); window.scrollTo({ top:0, behavior:"smooth" }); }
+$("#prevBtn").onclick = () => go(S.step - 1);
+$("#nextBtn").onclick = () => go(S.step + 1);
+
+function updateBar(){
+  const done = STEPS.filter(x => stepDone(x.n)).length;
+  $("#progTxt").textContent = `${done} / 6 étapes`; $("#progBar").style.width = (done / 6 * 100) + "%";
+  const todo = checks().filter(c => c.step === S.step && !c.ok);
+  const bloq = todo.filter(c => !c.conseil);
+  const msg = $("#msg");
+  if (S.step === 6){
+    const all = checks().filter(c => !c.ok && !c.conseil);
+    msg.className = "msg " + (all.length ? "hint" : "ok");
+    msg.textContent = all.length ? `Encore ${all.length} point${all.length > 1 ? "s" : ""} à régler (voir la liste).` : "✓ Votre équipe est prête pour Blaise Robotics !";
+  } else if (bloq.length){ msg.className = "msg hint"; msg.textContent = "Pas encore validé ✕ " + bloq[0].txt.replace(/ \(règlement\)/, "") + (bloq.length > 1 ? ` (+ ${bloq.length - 1})` : ""); }
+  else if (todo.length){ msg.className = "msg hint"; msg.textContent = "✓ Étape terminée. Conseil pas encore suivi ✕ " + todo[0].txt; }
+  else { msg.className = "msg ok"; msg.textContent = "✓ Étape terminée !"; }
+  $("#prevBtn").disabled = S.step === 1;
+  $("#nextBtn").style.visibility = S.step === 6 ? "hidden" : "visible";
+  $("#teamName").textContent = teamName();
+}
+function refresh(){ save(); renderSteps(); updateBar(); }
+
+function render(){
+  renderSteps();
+  const v = $("#view");
+  [null, step1, step2, step3, step4, step5, step6][S.step](v);
+  updateBar();
+}
+
+/* ================= délégation d'événements ================= */
+const ACT = {}, IN = {}, CH = {};
+const view = $("#view");
+view.addEventListener("click", e => { const t = e.target.closest("[data-act]"); if (t && ACT[t.dataset.act]){ e.preventDefault(); ACT[t.dataset.act](t, e); } });
+view.addEventListener("input", e => { const t = e.target.closest("[data-in]"); if (t && IN[t.dataset.in]) IN[t.dataset.in](t, e); });
+view.addEventListener("change", e => { const t = e.target.closest("[data-ch]"); if (t && CH[t.dataset.ch]) CH[t.dataset.ch](t, e); });
+view.addEventListener("keydown", e => { const t = e.target.closest("[data-enter]"); if (t && e.key === "Enter"){ e.preventDefault(); ACT[t.dataset.enter]?.(t, e); } });
+
+/* ================= ÉTAPE 1 : les membres ================= */
+function step1(v){
+  const m = M(), full = m.length >= D.maxMembres;
+  v.innerHTML = `
+  <div class="intro">
+    <h2>1. Les membres de l'équipe</h2>
+    <p class="lead">Ajoutez chaque élève de l'équipe avec son prénom et sa photo (ou un avatar robot), puis la photo de groupe.</p>
+    <div class="tips">
+      <div class="tip"><b>📋 Le règlement</b>Équipes de <span class="kw">${D.maxMembres} élèves maximum</span>, <span class="kw">uniquement des 3e</span>, et <span class="kw">obligatoirement mixtes</span>.</div>
+      <div class="tip priv"><b>🔒 Vos photos restent ici</b>Les photos sont gardées uniquement sur cet ordinateur (et dans votre fichier de sauvegarde). Rien n'est envoyé sur internet. Une photo, c'est seulement avec l'accord de l'élève : sinon, l'avatar robot fait très bien l'affaire !</div>
+    </div>
+  </div>
+  <div class="panel">
+    <h3><span class="num">1</span>Les élèves <span class="muted small">(${m.length} / ${D.maxMembres})</span></h3>
+    <div class="members">
+      ${m.map(x => `
+      <div class="mcard">
+        <button class="del" data-act="delM" data-id="${x.id}" title="Retirer ${esc(x.prenom || "cet élève")}">✕</button>
+        <img class="face" src="${faceSrc(x)}" alt="">
+        <input type="text" data-in="prenom" data-id="${x.id}" value="${esc(x.prenom)}" placeholder="Prénom" maxlength="20" aria-label="Prénom">
+        <div class="row" style="justify-content:center">
+          <button class="btn sm ghost" data-act="camM" data-id="${x.id}">📷 Webcam</button>
+          <label class="btn sm ghost">🖼 Importer<input type="file" accept="image/*" capture="user" hidden data-ch="fileM" data-id="${x.id}"></label>
+        </div>
+        ${x.photo ? `<button class="btn sm danger" data-act="noPh" data-id="${x.id}">Utiliser l'avatar</button>` : `
+        <div class="swatches">${AVC.map((c, i) => `<button class="sw" style="background:${c}" data-act="avC" data-id="${x.id}" data-v="${i}" aria-pressed="${(x.av?.c || 0) === i}" title="Couleur ${i + 1}"></button>`).join("")}</div>
+        <div class="faces">${[0,1,2,3].map(f => `<button data-act="avF" data-id="${x.id}" data-v="${f}" aria-pressed="${(x.av?.f || 0) === f}" title="Visage ${f + 1}"><img src="${svgURL(avatarSVG({ c:x.av?.c || 0, f }))}" alt=""></button>`).join("")}</div>`}
+      </div>`).join("")}
+      <button class="addcard" data-act="addM" ${full ? "disabled" : ""}>${full ? `🚫<br>${D.maxMembres} élèves maximum<br><span class="small">(règlement)</span>` : `＋<br>Ajouter un élève`}</button>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3><span class="num">2</span>L'équipe</h3>
+      <label class="small muted">Classe<input type="text" data-in="classe" value="${esc(S.classe)}" placeholder="ex. 3eA" maxlength="12" style="max-width:180px; display:block"></label>
+      <label class="ck"><input type="checkbox" data-ch="tous3e" ${S.tous3e ? "checked" : ""}> Tous les membres de l'équipe sont en 3e.</label>
+      <label class="ck"><input type="checkbox" data-ch="mixte" ${S.mixte ? "checked" : ""}> Notre équipe est mixte (filles et garçons).</label>
+    </div>
+    <div class="panel">
+      <h3><span class="num">3</span>La photo de groupe</h3>
+      ${S.photoGroupe ? `<img class="groupph" src="${S.photoGroupe}" alt="Photo de groupe">` : `<div class="groupph">Pas encore de photo de groupe</div>`}
+      <div class="row" style="margin-top:10px">
+        <button class="btn sm ghost" data-act="camG">📷 Webcam</button>
+        <label class="btn sm ghost">🖼 Importer<input type="file" accept="image/*" hidden data-ch="fileG"></label>
+        ${S.photoGroupe ? `<button class="btn sm danger" data-act="noG">Retirer</button>` : ""}
+      </div>
+    </div>
+  </div>`;
+}
+ACT.addM = () => { if (M().length >= D.maxMembres) return; const id = uid(); S.membres.push({ id, prenom:"", photo:null, av:{ c:M().length % AVC.length, f:M().length % 4 } }); save(); render(); setTimeout(() => document.querySelector(`[data-in="prenom"][data-id="${id}"]`)?.focus(), 30); };
+ACT.delM = t => {
+  const m = byId(t.dataset.id); if (!m) return;
+  if (!confirm(`Retirer ${m.prenom || "cet élève"} de l'équipe ? Ses rôles et sa photo seront supprimés.`)) return;
+  S.membres = S.membres.filter(x => x.id !== m.id);
+  Object.values(S.roles).forEach(r => { if (r.t === m.id) r.t = null; if (r.a === m.id) r.a = null; });
+  if (S.chef.id === m.id) S.chef.id = null;
+  delete S.chef.accord[m.id]; delete S.nom.votes[m.id]; delete S.quiz[m.id];
+  save(); render();
+};
+IN.prenom = t => { const m = byId(t.dataset.id); if (m){ m.prenom = t.value; refresh(); } };
+IN.classe = t => { S.classe = t.value; refresh(); };
+CH.tous3e = t => { S.tous3e = t.checked; refresh(); };
+CH.mixte = t => { S.mixte = t.checked; refresh(); };
+ACT.camM = t => openCam({ type:"m", id:t.dataset.id }, `Photo de ${prenom(t.dataset.id)}`);
+ACT.camG = () => openCam({ type:"g" }, "Photo de groupe");
+CH.fileM = async t => { const f = t.files[0]; if (f) setPhoto({ type:"m", id:t.dataset.id }, await fileToData(f, "carre")); };
+CH.fileG = async t => { const f = t.files[0]; if (f) setPhoto({ type:"g" }, await fileToData(f, "groupe")); };
+ACT.noPh = t => { const m = byId(t.dataset.id); if (m){ m.photo = null; save(); render(); } };
+ACT.noG = () => { S.photoGroupe = null; save(); render(); };
+ACT.avC = t => { const m = byId(t.dataset.id); m.av = { ...m.av, c:+t.dataset.v }; save(); render(); };
+ACT.avF = t => { const m = byId(t.dataset.id); m.av = { ...m.av, f:+t.dataset.v }; save(); render(); };
+
+/* ================= ÉTAPE 2 : le nom et la devise ================= */
+// mot-valise : début de A jusqu'à sa dernière voyelle + B en minuscules (Turbo + Lynx = Turbolynx)
+function mv(a, b){ const m = a.match(/^.*[aeiouyéèêàâîôû]/i); const d = m && m[0].length >= 3 ? m[0] : a; return d + b.toLowerCase(); }
+function genNoms(){
+  const w = S.nom.mots, bank = Object.values(D.mots).flat();
+  const out = new Set(); let g = 0;
+  while (out.size < 12 && g++ < 300){
+    const A = pick(w), others = w.filter(x => x !== A), B = others.length ? pick(others) : pick(bank.filter(x => x !== A));
+    const P = pick(D.prefixes), Sx = pick(D.suffixes), low = x => x.trim().toLowerCase();
+    if (low(P) === low(A) || low(Sx) === low(A) || low(A).endsWith(low(Sx))) continue;   // pas de « Turboturbo »
+    const n = pick(D.modeles).replace("{A}", A).replace("{B}", B).replace("{a}", A.toLowerCase()).replace("{P}", P).replace("{S}", Sx).replace("{MV}", mv(A, B));
+    out.add(n.replace(/\s+/g, " ").trim());
+  }
+  S.nom.props = [...out];
+}
+function tally(){ const t = {}; S.nom.favoris.forEach(f => t[f] = 0); Object.values(S.nom.votes).forEach(f => { if (f in t) t[f]++; }); return t; }
+function step2(v){
+  const N = S.nom, mine = N.mots.filter(w => !Object.values(D.mots).flat().includes(w));
+  const t = tally(), best = Math.max(0, ...Object.values(t));
+  v.innerHTML = `
+  <div class="intro">
+    <h2>2. Le nom et la devise</h2>
+    <p class="lead">Choisissez des mots qui vous ressemblent, laissez l'appli les mélanger, gardez vos coups de cœur, puis votez !</p>
+    <div class="tips">
+      <div class="tip"><b>📋 Le règlement</b>L'équipe doit avoir <span class="kw">un nom et un logo</span> <span class="kw">en lien avec le concours</span> : robotique, vitesse, SUMO, défis…</div>
+      <div class="tip"><b>💡 Un bon nom, c'est…</b>court, facile à prononcer, original, et il donne envie d'en faire un logo.</div>
+    </div>
+  </div>
+  <div class="panel">
+    <h3><span class="num">1</span>Vos mots <span class="muted small">(cliquez pour choisir, ${N.mots.length} choisi${N.mots.length > 1 ? "s" : ""})</span></h3>
+    ${Object.entries(D.mots).map(([th, ws]) => `<div class="theme"><h4>${esc(th)}</h4><div class="chips">${ws.map(w => `<button class="chip" data-act="mot" data-v="${esc(w)}" aria-pressed="${N.mots.includes(w)}">${esc(w)}</button>`).join("")}</div></div>`).join("")}
+    <div class="theme"><h4>Vos propres mots</h4><div class="chips">${mine.map(w => `<button class="chip mine" data-act="mot" data-v="${esc(w)}" aria-pressed="true" title="Retirer">${esc(w)} ✕</button>`).join("")}</div></div>
+    <div class="row" style="max-width:520px"><input type="text" id="ownWord" placeholder="Un mot à vous (passion, lieu, objet…)" maxlength="18" data-enter="addMot" style="flex:1"><button class="btn sm ghost" data-act="addMot">Ajouter</button></div>
+  </div>
+  <div class="panel">
+    <h3><span class="num">2</span>Les propositions</h3>
+    <p class="muted small">Cliquez sur ♡ pour garder un nom dans vos favoris (8 au maximum).</p>
+    <button class="btn" data-act="gen" ${N.mots.length ? "" : "disabled"}>🎲 ${N.props.length ? "Encore d'autres idées !" : "Mélanger nos mots"}</button>
+    ${N.mots.length ? "" : `<span class="muted small" style="margin-left:8px">Choisissez d'abord au moins un mot.</span>`}
+    <div class="props" style="margin-top:12px">${N.props.map(p => `<button class="prop ${N.favoris.includes(p) ? "fav" : ""}" data-act="fav" data-v="${esc(p)}"><span>${esc(p)}</span><span>${N.favoris.includes(p) ? "♥" : "♡"}</span></button>`).join("")}</div>
+    <div class="row" style="margin-top:12px; max-width:520px"><input type="text" id="ownName" placeholder="Ou une idée de nom à vous…" maxlength="30" data-enter="addFav" style="flex:1"><button class="btn sm ghost" data-act="addFav">♥ Ajouter aux favoris</button></div>
+  </div>
+  <div class="panel">
+    <h3><span class="num">3</span>Le vote</h3>
+    ${N.favoris.length < 2 ? `<p class="muted">Gardez au moins 2 favoris pour voter. ${N.favoris.length ? `Favori : <b>${esc(N.favoris[0])}</b>` : ""}</p>` :
+    M().length ? `<p class="muted small">Chaque élève vote pour son nom préféré (une voix chacun).</p>
+    <div style="overflow-x:auto"><table class="vote"><thead><tr><th>Nom</th>${M().map(m => `<th>${esc(m.prenom || "?")}</th>`).join("")}<th>Voix</th><th></th></tr></thead><tbody>
+      ${N.favoris.map(f => `<tr class="${best && t[f] === best ? "lead" : ""}"><td class="nm">${esc(f)}</td>${M().map(m => `<td><input type="radio" name="v_${m.id}" data-ch="vote" data-id="${m.id}" data-v="${esc(f)}" ${N.votes[m.id] === f ? "checked" : ""} aria-label="${esc(m.prenom)} vote pour ${esc(f)}"></td>`).join("")}<td class="score">${t[f]}</td><td><button class="btn sm ${N.choisi === f ? "" : "ghost"}" data-act="retenir" data-v="${esc(f)}">${N.choisi === f ? "✓ Retenu" : "Retenir"}</button> <button class="btn sm danger" data-act="unfav" data-v="${esc(f)}" title="Retirer des favoris">✕</button></td></tr>`).join("")}
+    </tbody></table></div>` : `<p class="muted">Ajoutez d'abord les élèves (étape 1).</p>`}
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3><span class="num">4</span>Notre nom</h3>
+      <input type="text" class="bigname" data-in="choisi" value="${esc(N.choisi)}" placeholder="Le nom retenu" maxlength="30">
+      <label class="ck"><input type="checkbox" data-ch="lien" ${N.lien ? "checked" : ""}> Notre nom a un lien avec le concours (robotique, vitesse, SUMO, défis…).</label>
+    </div>
+    <div class="panel">
+      <h3><span class="num">5</span>Notre devise</h3>
+      <input type="text" data-in="devise" value="${esc(S.devise)}" placeholder="Une phrase courte qui vous représente" maxlength="70">
+      <p class="muted small" style="margin:8px 0 6px">💡 Courte (8 mots maximum), facile à retenir : une rime ou un jeu de mots, ça marche bien ! Vous pouvez partir d'un exemple :</p>
+      <div class="chips">${D.devises.map(d => `<button class="chip" data-act="devise" data-v="${esc(d)}">${esc(d)}</button>`).join("")}</div>
+    </div>
+  </div>`;
+}
+ACT.mot = t => { const w = t.dataset.v, a = S.nom.mots; S.nom.mots = a.includes(w) ? a.filter(x => x !== w) : [...a, w]; save(); render(); };
+ACT.addMot = () => { const i = $("#ownWord"), w = i.value.trim(); if (!w) return; if (!S.nom.mots.includes(w)) S.nom.mots.push(w.charAt(0).toUpperCase() + w.slice(1)); save(); render(); $("#ownWord").focus(); };
+ACT.gen = () => { genNoms(); save(); render(); };
+ACT.fav = t => { const p = t.dataset.v, F = S.nom.favoris; if (F.includes(p)) S.nom.favoris = F.filter(x => x !== p); else if (F.length < 8) F.push(p); else alert("8 favoris au maximum : retirez-en un d'abord."); cleanVotes(); save(); render(); };
+ACT.addFav = () => { const i = $("#ownName"), p = i.value.trim(); if (!p) return; if (S.nom.favoris.length >= 8) return alert("8 favoris au maximum : retirez-en un d'abord."); if (!S.nom.favoris.includes(p)) S.nom.favoris.push(p); save(); render(); };
+ACT.unfav = t => { S.nom.favoris = S.nom.favoris.filter(x => x !== t.dataset.v); cleanVotes(); save(); render(); };
+function cleanVotes(){ Object.keys(S.nom.votes).forEach(k => { if (!S.nom.favoris.includes(S.nom.votes[k])) delete S.nom.votes[k]; }); }
+CH.vote = t => { S.nom.votes[t.dataset.id] = t.dataset.v; save(); render(); };
+ACT.retenir = t => { S.nom.choisi = t.dataset.v; save(); render(); };
+IN.choisi = t => { S.nom.choisi = t.value; refresh(); };
+CH.lien = t => { S.nom.lien = t.checked; refresh(); };
+IN.devise = t => { S.devise = t.value; refresh(); };
+ACT.devise = t => { S.devise = t.dataset.v; save(); render(); };
+
+/* ================= ÉTAPE 3 : le chef ================= */
+function step3(v){
+  const r = D.roles.find(x => x.id === "chef"), c = chef();
+  v.innerHTML = `
+  <div class="intro">
+    <h2>3. Le chef d'équipe</h2>
+    <p class="lead">Discutez ensemble et choisissez votre chef <b>d'un commun accord</b>. Le chef garde aussi d'autres rôles dans l'équipe.</p>
+    <div class="tips">
+      <div class="tip"><b>📋 Le règlement</b>« ${esc(r.extrait)} »</div>
+      <div class="tip"><b>🧭 Ses missions</b><ul style="margin:0; padding-left:20px">${r.missions.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div class="tip"><b>✅ Fait pour ce rôle si…</b>${r.pourToi.map(esc).join(", ")}.</div>
+    </div>
+  </div>
+  ${M().length ? `
+  <div class="panel">
+    <h3><span class="num">1</span>Notre chef d'équipe est…</h3>
+    <div class="pick">${M().map(m => `<button data-act="chef" data-id="${m.id}" aria-pressed="${S.chef.id === m.id}"><img src="${faceSrc(m)}" alt="">${esc(m.prenom || "?")}${S.chef.id === m.id ? `<span class="crown">🧭 Chef d'équipe</span>` : ""}</button>`).join("")}</div>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3><span class="num">2</span>Pourquoi ce choix ?</h3>
+      <p class="muted small">Expliquez en une ou deux phrases pourquoi ${c ? esc(c.prenom) : "cette personne"} est la bonne personne pour ce rôle.</p>
+      <textarea data-in="pourquoi" maxlength="400" placeholder="Nous avons choisi … parce que …">${esc(S.chef.pourquoi)}</textarea>
+    </div>
+    <div class="panel">
+      <h3><span class="num">3</span>Tout le monde est d'accord ?</h3>
+      <p class="muted small">Chaque élève coche sa case.</p>
+      ${M().map(m => `<label class="ck"><input type="checkbox" data-ch="accord" data-id="${m.id}" ${S.chef.accord[m.id] ? "checked" : ""}> ${esc(m.prenom || "?")} est d'accord.</label>`).join("")}
+    </div>
+  </div>` : `<div class="panel"><p class="muted">Ajoutez d'abord les élèves (étape 1).</p></div>`}`;
+}
+ACT.chef = t => {
+  const id = t.dataset.id; S.chef.id = id; S.chef.accord = {};
+  const r = R("chef"); r.t = id; if (r.a === id) r.a = null;
+  save(); render();
+};
+IN.pourquoi = t => { S.chef.pourquoi = t.value; refresh(); };
+CH.accord = t => { S.chef.accord[t.dataset.id] = t.checked; refresh(); };
+
+/* ================= ÉTAPE 4 : les rôles ================= */
+function quizScores(id){
+  const a = S.quiz[id] || {}, sc = Object.fromEntries(D.roles.map(r => [r.id, 0]));
+  D.quiz.forEach((q, qi) => { const rep = q.rep[a[qi]]; if (rep) rep.r.forEach(r => { if (r in sc) sc[r]++; }); });
+  return sc;
+}
+function top3(id){
+  const a = S.quiz[id]; if (!a || !Object.keys(a).length) return [];
+  const sc = quizScores(id);
+  return D.roles.filter(r => sc[r.id] > 0).sort((x, y) => sc[y.id] - sc[x.id]).slice(0, 3).map(r => r.id);
+}
+function planOral(){
+  const parts = D.oral.map(p => ({ ...p, sp:[] }));
+  parts.forEach(p => { for (const r of p.roles){ const t = tit(r); if (t && byId(t)){ p.sp.push(t); break; } } });
+  const has = id => parts.some(p => p.sp.includes(id));
+  const load = id => parts.filter(q => q.sp.includes(id)).length;
+  M().forEach(m => {
+    if (has(m.id)) return;
+    let p = parts.find(q => q.roles.some(r => tit(r) === m.id))
+         || parts.find(q => q.roles.some(r => adj(r) === m.id))
+         || parts.find(q => !q.sp.length)
+         || [...parts].sort((a, b) => b.sp.reduce((s, x) => s + load(x), 0) - a.sp.reduce((s, x) => s + load(x), 0) || a.sp.length - b.sp.length)[0];
+    p.sp.push(m.id);
+  });
+  return parts;
+}
+const fmtS = s => s >= 60 ? `${Math.floor(s / 60)} min${s % 60 ? " " + (s % 60) + " s" : ""}` : `${s} s`;
+
+function step4(v){
+  const tabs = [["fiches","📖 Découvrir les rôles"],["quiz","❓ Le quiz"],["attribuer","🧩 Attribuer les rôles"],["oral","🎤 Plan de l'oral"]];
+  v.innerHTML = `
+  <div class="intro">
+    <h2>4. Les rôles</h2>
+    <p class="lead">Découvrez les ${D.roles.length} rôles, faites le quiz chacun votre tour, puis répartissez les rôles : un <b>titulaire</b> (responsable) et un <b>adjoint</b> (remplaçant) pour chaque rôle. Un élève peut avoir plusieurs rôles.</p>
+  </div>
+  <div class="subtabs noprint">${tabs.map(([k, l]) => `<button data-act="tab4" data-v="${k}" ${S.tab4 === k ? 'aria-current="page"' : ""}>${l}</button>`).join("")}</div>
+  <div id="t4"></div>`;
+  ({ fiches:tabFiches, quiz:tabQuiz, attribuer:tabAttr, oral:tabOral })[S.tab4]($("#t4"));
+}
+ACT.tab4 = t => { S.tab4 = t.dataset.v; save(); render(); };
+function whoLine(r){ const T = tit(r.id), A = adj(r.id); return (T || A) ? `Titulaire : <b>${T ? esc(prenom(T)) : "—"}</b> · Adjoint : <b>${A ? esc(prenom(A)) : "—"}</b>` : "Pas encore attribué"; }
+function tabFiches(el){
+  el.innerHTML = `<div class="rolecards">${allRoles().map(r => `
+    <article class="rc" style="--c:${r.couleur}">
+      <header>${r.icone} ${esc(r.nom)}</header>
+      <div class="body">
+        <h5>Missions</h5><ul>${r.missions.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        ${r.livrables.length ? `<h5>Ce que tu rends</h5><ul>${r.livrables.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        ${r.pourToi.length ? `<h5>Fait pour toi si…</h5><p style="margin:0">${r.pourToi.map(esc).join(", ")}.</p>` : ""}
+        ${r.epreuves.length ? `<h5>Épreuves</h5><div class="tags">${r.epreuves.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+        ${r.extrait ? `<details><summary>📋 Ce que dit le règlement</summary><blockquote>« ${esc(r.extrait)} »</blockquote></details>` : ""}
+      </div>
+      <div class="who">${whoLine(r)}</div>
+    </article>`).join("")}</div>`;
+}
+function tabQuiz(el){
+  if (!M().length){ el.innerHTML = `<div class="panel"><p class="muted">Ajoutez d'abord les élèves (étape 1).</p></div>`; return; }
+  if (!byId(S.quizM)) S.quizM = M()[0].id;
+  const id = S.quizM, a = S.quiz[id] || {}, sc = quizScores(id), t3 = top3(id), max = Math.max(1, ...Object.values(sc));
+  const complete = Object.keys(a).length === D.quiz.length;
+  el.innerHTML = `
+  <div class="panel">
+    <h3>Qui répond au quiz ?</h3>
+    <div class="qwho">${M().map(m => { const done = S.quiz[m.id] && Object.keys(S.quiz[m.id]).length === D.quiz.length; return `<button data-act="quizM" data-id="${m.id}" aria-pressed="${m.id === id}"><img src="${faceSrc(m)}" alt="">${esc(m.prenom || "?")}${done ? ` <span class="ok">✓</span>` : ""}</button>`; }).join("")}</div>
+    <p class="muted small">Réponds sincèrement : il n'y a pas de bonne ou de mauvaise réponse. Le quiz donne des idées, mais c'est l'équipe qui décide ensuite ensemble.</p>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Les questions de ${esc(prenom(id))} <span class="muted small">(${Object.keys(a).length} / ${D.quiz.length})</span></h3>
+      ${D.quiz.map((q, qi) => `<div class="qq"><p>${qi + 1}. ${esc(q.q)}</p><div class="opts">${q.rep.map((r, ri) => `<button data-act="rep" data-q="${qi}" data-r="${ri}" aria-pressed="${a[qi] === ri}">${esc(r.t)}</button>`).join("")}</div></div>`).join("")}
+    </div>
+    <div class="panel" style="align-self:start; position:sticky; top:92px">
+      <h3>Les rôles qui te correspondent</h3>
+      ${Object.keys(a).length ? `
+      ${complete ? `<p>Ton top 3 : ${t3.map(r => { const x = roleById(r); return `<span class="pill" style="--c:${x.couleur}">${x.icone} ${esc(x.nom)}</span>`; }).join(" ")}</p>` : `<p class="muted small">Réponds à toutes les questions pour voir ton top 3.</p>`}
+      <div class="res">${D.roles.map(r => `<div class="bar1 ${complete && t3.includes(r.id) ? "top" : ""}" style="--c:${r.couleur}"><b>${r.icone} ${esc(r.nom)}</b><i><span style="width:${sc[r.id] / max * 100}%"></span></i><span>${sc[r.id]}</span></div>`).join("")}</div>
+      ${complete ? `<button class="btn sm ghost" style="margin-top:12px" data-act="nextQuiz">Élève suivant →</button>` : ""}` : `<p class="muted">Les résultats s'affichent au fur et à mesure.</p>`}
+    </div>
+  </div>`;
+}
+ACT.quizM = t => { S.quizM = t.dataset.id; save(); render(); };
+ACT.rep = t => { const id = S.quizM; (S.quiz[id] ||= {})[t.dataset.q] = +t.dataset.r; save(); render(); };
+ACT.nextQuiz = () => {
+  const m = M(), i = m.findIndex(x => x.id === S.quizM);
+  const nxt = m.slice(i + 1).concat(m.slice(0, i)).find(x => !(S.quiz[x.id] && Object.keys(S.quiz[x.id]).length === D.quiz.length));
+  if (nxt){ S.quizM = nxt.id; save(); render(); window.scrollTo({ top:0, behavior:"smooth" }); }
+  else { S.tab4 = "attribuer"; save(); render(); }
+};
+function tabAttr(el){
+  const m = M();
+  if (!m.length){ el.innerHTML = `<div class="panel"><p class="muted">Ajoutez d'abord les élèves (étape 1).</p></div>`; return; }
+  const lim = limitT(), sug = Object.fromEntries(m.map(x => [x.id, top3(x.id)]));
+  el.innerHTML = `
+  <div class="panel">
+    <h3>Qui fait quoi ?</h3>
+    <p class="muted small">Cliquez dans une case : 1 clic = <b>titulaire</b>, 2 clics = <b>adjoint</b>, 3 clics = rien. La ligne du chef se règle à l'étape 3. <span style="color:#E0A100">★</span> = suggéré par le quiz.</p>
+    <div style="overflow-x:auto"><table class="matrix">
+      <thead><tr><th style="text-align:left">Rôle</th>${m.map(x => `<th><img src="${faceSrc(x)}" alt="">${esc(x.prenom || "?")}</th>`).join("")}</tr></thead>
+      <tbody>${allRoles().map(r => `<tr style="--c:${r.couleur}"><td class="rn">${r.icone} ${esc(r.nom)}${r.custom ? ` <button class="btn sm danger" data-act="delRole" data-id="${r.id}" title="Supprimer ce rôle">✕</button>` : ""}</td>
+        ${m.map(x => { const st = tit(r.id) === x.id ? "T" : adj(r.id) === x.id ? "A" : ""; const lock = r.id === "chef" && st === "T";
+          return `<td><button class="cell ${st} ${lock ? "locked" : ""}" data-act="cell" data-r="${r.id}" data-id="${x.id}" ${lock ? 'title="Le chef se choisit à l\'étape 3"' : ""} aria-label="${esc(r.nom)} : ${esc(x.prenom)}">${st === "T" ? "Titulaire" : st === "A" ? "Adjoint" : ""}${sug[x.id].includes(r.id) ? `<span class="star">★</span>` : ""}</button></td>`; }).join("")}</tr>`).join("")}
+      </tbody>
+      <tfoot><tr><td style="text-align:left" class="small muted">Rôles principaux<br>Adjoint de</td>${m.map(x => { const n = countT(x); return `<td><span class="cnt ${n === 0 ? "ko" : n > lim ? "warn" : ""}">${n}</span><br><span class="small muted">${countA(x)}</span></td>`; }).join("")}</tr></tfoot>
+    </table></div>
+    <div class="legend"><span><i style="background:var(--navy)"></i>Titulaire : responsable du rôle</span><span><i style="border:2px solid var(--navy)"></i>Adjoint : aide et remplace le titulaire s'il est absent</span><span>Charge conseillée : ${lim} rôles principaux maximum</span></div>
+  </div>
+  <div class="panel">
+    <h3>Ajouter un rôle</h3>
+    <p class="muted small">Un besoin que la liste ne couvre pas ? Créez votre propre rôle (ex. photographe, responsable de la clé USB…).</p>
+    <div class="row"><input type="text" id="crNom" placeholder="Nom du rôle" maxlength="30" style="max-width:240px"><input type="text" id="crMis" placeholder="Sa mission principale" maxlength="120" style="flex:1; min-width:220px" data-enter="addRole"><button class="btn sm" data-act="addRole">＋ Ajouter</button></div>
+  </div>`;
+}
+ACT.cell = t => {
+  const rid = t.dataset.r, id = t.dataset.id, r = R(rid);
+  const st = r.t === id ? "T" : r.a === id ? "A" : "";
+  if (rid === "chef"){ if (st === "T") return; r.a = st === "A" ? null : id; }
+  else if (st === "") { r.t = id; if (r.a === id) r.a = null; }
+  else if (st === "T") { r.t = null; r.a = id; }
+  else r.a = null;
+  save(); render();
+};
+ACT.addRole = () => {
+  const n = $("#crNom").value.trim(), mi = $("#crMis").value.trim();
+  if (!n) return $("#crNom").focus();
+  S.custom.push({ id:"c" + uid(), nom:n, mission:mi }); save(); render();
+};
+ACT.delRole = t => { if (!confirm("Supprimer ce rôle ?")) return; S.custom = S.custom.filter(c => c.id !== t.dataset.id); delete S.roles[t.dataset.id]; save(); render(); };
+function oralHTML(){
+  const P = planOral(), tot = P.reduce((s, p) => s + p.duree, 0);
+  const col = p => roleById(p.roles[0])?.couleur || "#546E7A";
+  return `
+    <div class="timeline">${P.map(p => `<div style="flex:${p.duree}; background:${col(p)}" title="${esc(p.titre)}">${fmtS(p.duree)}</div>`).join("")}</div>
+    <table class="otable"><thead><tr><th>#</th><th>Partie du dossier</th><th>Qui présente</th><th>Durée</th></tr></thead><tbody>
+      ${P.map((p, i) => `<tr><td>${i + 1}</td><td><span class="pill" style="--c:${col(p)}">${roleById(p.roles[0])?.icone || ""}</span> ${esc(p.titre)}</td><td>${p.sp.length ? p.sp.map(x => `<b>${esc(prenom(x))}</b>`).join(" et ") : `<span style="color:var(--ko)">à attribuer</span>`}</td><td class="t">${fmtS(p.duree)}</td></tr>`).join("")}
+      <tr><td></td><td><b>Total</b> <span class="muted small">(puis 10 min de questions du jury)</span></td><td></td><td class="t"><b>${fmtS(tot)}</b></td></tr>
+    </tbody></table>
+    ${M().length ? `<h4 style="margin-top:14px">Chacun sa partie</h4><ul>${M().map(m => { const mine = P.filter(p => p.sp.includes(m.id)); return `<li><b>${esc(m.prenom || "?")}</b> : ${mine.length ? mine.map(p => esc(p.titre) + (p.sp.length > 1 ? " <span class='muted small'>(à deux)</span>" : "")).join(" ; ") : "<span style='color:var(--ko)'>aucune partie</span>"}</li>`; }).join("")}</ul>` : ""}`;
+}
+function tabOral(el){
+  el.innerHTML = `
+  <div class="panel">
+    <h3>🎤 Le plan de l'oral</h3>
+    <p class="muted small">Le règlement prévoit ${fmtS(D.dureeOral)} de présentation sans interruption, puis 10 min de questions. Ici, <b>tout le monde parle</b> : chacun présente la partie liée à son rôle principal. Le chef organise les répétitions et surveille le chrono.</p>
+    ${oralHTML()}
+  </div>`;
+}
+
+/* ================= ÉTAPE 5 : le logo (voir logo.js) ================= */
+function step5(v){ LOGO.mount(v); }
+const slug = s => (s || "equipe").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-|-$/g, "").toLowerCase() || "equipe";
+function dlBlob(blob, name){ const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); }
+function dlCanvas(cv, name){ cv.toBlob(b => dlBlob(b, name), "image/png"); }
+ACT.lgPng = async () => dlCanvas(await LOGO.png(1000), `logo-${slug(teamName())}.png`);
+
+/* ================= ÉTAPE 6 : bilan ================= */
+function rr(x, X, Y, W, H, r){ x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + W, Y, X + W, Y + H, r); x.arcTo(X + W, Y + H, X, Y + H, r); x.arcTo(X, Y + H, X, Y, r); x.arcTo(X, Y, X + W, Y, r); x.closePath(); }
+function cover(x, img, X, Y, W, H){ const k = Math.max(W / img.width, H / img.height), w = W / k, h = H / k; x.drawImage(img, (img.width - w) / 2, (img.height - h) / 2, w, h, X, Y, W, H); }
+function fitFont(x, txt, font, size, maxW){ let s = size; do { x.font = font.replace("#", s); } while (x.measureText(txt).width > maxW && --s > 10); return s; }
+const pillsOf = m => [
+  ...allRoles().filter(r => tit(r.id) === m.id).map(r => ({ r, t:true })),
+  ...allRoles().filter(r => adj(r.id) === m.id).map(r => ({ r, t:false }))];
+let orgBusy = 0;
+async function drawOrg(cv){
+  const my = ++orgBusy;
+  try{ await document.fonts.ready; }catch(e){}
+  const W = 1600, FD = "'Chakra Petch',sans-serif", FB = "'Atkinson Hyperlegible',sans-serif";
+  const ch = chef(), others = ch ? M().filter(m => m !== ch) : M();
+  const cardH = m => 205 + Math.max(1, pillsOf(m).length) * 44;
+  const headH = 300, chefH = ch ? cardH(ch) : 0, rowH = others.length ? Math.max(...others.map(cardH)) : 0;
+  const H = headH + (ch ? chefH + (others.length ? 90 : 20) : 0) + rowH + 100;
+  const lsrc = await LOGO.exportSrc();
+  const srcs = [lsrc, S.photoGroupe, ...M().map(faceSrc)].filter(Boolean);
+  const imgs = {}; await Promise.all(srcs.map(s => loadImg(s).then(i => imgs[s] = i).catch(() => {})));
+  if (my !== orgBusy) return;
+  cv.width = W; cv.height = H;
+  const x = cv.getContext("2d");
+  x.fillStyle = "#fff"; x.fillRect(0, 0, W, H);
+  const g = x.createLinearGradient(0, 0, 0, headH); g.addColorStop(0, "#E3EAF7"); g.addColorStop(1, "#fff");
+  x.fillStyle = g; x.fillRect(0, 0, W, headH);
+  // en-tête
+  const lg = imgs[lsrc];
+  if (lg){ if (S.logo.useImg){ const k = Math.min(230 / lg.width, 230 / lg.height); x.drawImage(lg, 40 + (230 - lg.width * k) / 2, 35 + (230 - lg.height * k) / 2, lg.width * k, lg.height * k); } else x.drawImage(lg, 40, 35, 230, 230); }
+  const gp = S.photoGroupe && imgs[S.photoGroupe], txW = W - 310 - (gp ? 470 : 40);
+  x.fillStyle = "#0B3C8C"; x.textAlign = "left"; x.textBaseline = "alphabetic";
+  fitFont(x, teamName() || "Notre équipe", `700 #px ${FD}`, 72, txW); x.fillText(teamName() || "Notre équipe", 300, 130);
+  if (S.devise.trim()){ x.fillStyle = "#56687C"; fitFont(x, `« ${S.devise.trim()} »`, `italic #px ${FB}`, 34, txW); x.fillText(`« ${S.devise.trim()} »`, 300, 185); }
+  x.fillStyle = "#13202F"; x.font = `600 26px ${FD}`; x.fillText([S.classe.trim(), "Blaise Robotics 2026-2027"].filter(Boolean).join(" · "), 300, 240);
+  if (gp){ x.save(); rr(x, W - 470, 30, 430, 242, 20); x.clip(); cover(x, gp, W - 470, 30, 430, 242); x.restore(); x.strokeStyle = "#fff"; x.lineWidth = 6; rr(x, W - 470, 30, 430, 242, 20); x.stroke(); }
+  // cartes
+  const card = (m, X, Y, w, h, isChef) => {
+    x.save(); x.shadowColor = "rgba(11,60,140,.18)"; x.shadowBlur = 24; x.shadowOffsetY = 8;
+    x.fillStyle = "#fff"; rr(x, X, Y, w, h, 22); x.fill(); x.restore();
+    x.lineWidth = isChef ? 5 : 2; x.strokeStyle = isChef ? "#0B3C8C" : "#D3DCE6"; rr(x, X, Y, w, h, 22); x.stroke();
+    const cx = X + w / 2, cy = Y + 82, r = 62, im = imgs[faceSrc(m)];
+    x.save(); x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.clip(); if (im) cover(x, im, cx - r, cy - r, r * 2, r * 2); x.restore();
+    x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.lineWidth = 5; x.strokeStyle = isChef ? "#0B3C8C" : "#E3EAF7"; x.stroke();
+    x.fillStyle = "#13202F"; x.textAlign = "center"; fitFont(x, m.prenom || "?", `700 #px ${FD}`, 34, w - 30); x.fillText(m.prenom || "?", cx, Y + 185);
+    const P = pillsOf(m); let py = Y + 205;
+    if (!P.length){ x.fillStyle = "#9AA7B5"; x.font = `italic 20px ${FB}`; x.fillText("pas encore de rôle", cx, py + 24); }
+    P.forEach(({ r: ro, t }) => {
+      const label = t ? `${ro.icone} ${ro.nom}` : `adjoint · ${ro.nom}`;
+      const fs = fitFont(x, label, `${t ? 700 : 400} #px ${FB}`, 20, w - 56);
+      const tw = x.measureText(label).width + 30, px = cx - tw / 2;
+      rr(x, px, py, tw, 34, 17);
+      if (t){ x.fillStyle = ro.couleur; x.fill(); x.fillStyle = "#fff"; }
+      else { x.fillStyle = "#fff"; x.fill(); x.lineWidth = 2.5; x.strokeStyle = ro.couleur; x.stroke(); x.fillStyle = ro.couleur; }
+      x.textBaseline = "middle"; x.fillText(label, cx, py + 18); x.textBaseline = "alphabetic";
+      py += 44;
+    });
+  };
+  let y = headH + 10;
+  const n = others.length, gap = 30, cw = n ? Math.min(340, (W - 80 - (n - 1) * gap) / n) : 0, x0 = (W - (n * cw + (n - 1) * gap)) / 2;
+  if (ch){
+    const w = 380, X = (W - w) / 2;
+    if (n){
+      const yb = y + chefH, ym = yb + 45, yr = yb + 90;
+      x.strokeStyle = "#0B3C8C"; x.lineWidth = 4; x.beginPath(); x.moveTo(W / 2, yb); x.lineTo(W / 2, ym);
+      const c0 = x0 + cw / 2, c1 = x0 + (n - 1) * (cw + gap) + cw / 2;
+      x.moveTo(Math.min(c0, W / 2), ym); x.lineTo(Math.max(c1, W / 2), ym);
+      for (let i = 0; i < n; i++){ const c = x0 + i * (cw + gap) + cw / 2; x.moveTo(c, ym); x.lineTo(c, yr); }
+      x.stroke();
+    }
+    card(ch, X, y, w, chefH, true);
+    y += chefH + 90;
+  }
+  others.forEach((m, i) => card(m, x0 + i * (cw + gap), y, cw, rowH, false));
+  // pied
+  x.textAlign = "center"; x.fillStyle = "#56687C"; x.font = `18px ${FB}`;
+  x.fillText("Pastille pleine : rôle principal (titulaire)   ·   Pastille vide : adjoint (remplaçant)", W / 2, H - 40);
+}
+function step6(v){
+  const C = checks(), rolesRows = allRoles();
+  const snippet = `{ nom:"${teamName().replace(/"/g, "'")}", classe:"${S.classe.trim().replace(/"/g, "'")}", membres:"${M().map(m => m.prenom.trim()).filter(Boolean).join(", ").replace(/"/g, "'")}" },`;
+  v.innerHTML = `
+  <div class="intro noprint">
+    <h2>6. Le bilan</h2>
+    <p class="lead">Vérifiez que tout est conforme au règlement, puis téléchargez l'organigramme, imprimez la fiche et envoyez le fichier à votre professeur.</p>
+  </div>
+  <div class="grid2 noprint">
+    <div class="panel">
+      <h3>✅ La liste de contrôle</h3>
+      <ul class="checks">${C.map(c => `<li class="${c.ok ? "ok" : c.conseil ? "cs" : "ko"}"><span class="i">${c.ok ? "✓" : c.conseil ? "!" : "✕"}</span><span>${esc(c.txt)}${c.conseil && !c.ok ? " <span class='small'>(conseil)</span>" : ""}</span>${c.ok ? "" : `<button class="btn sm ghost" data-act="goto" data-v="${c.step}">Étape ${c.step}</button>`}</li>`).join("")}</ul>
+    </div>
+    <div class="panel">
+      <h3>📤 Exporter</h3>
+      <div style="display:grid; gap:10px">
+        <button class="btn" data-act="orgPng">⬇ Organigramme (image PNG)</button>
+        <button class="btn" data-act="print">🖨 Imprimer la fiche d'équipe (ou PDF)</button>
+        <button class="btn ghost" data-act="lgPng">⬇ Logo (image PNG)</button>
+        <button class="btn ghost" data-act="prof">📨 Fichier pour le professeur (.json, sans photos)</button>
+      </div>
+      <h4 style="margin-top:16px">Pour le professeur : la ligne à coller dans <code>concours.js</code> (liste des équipes)</h4>
+      <div class="snippet" id="snip">${esc(snippet)}</div>
+      <button class="btn sm ghost" style="margin-top:6px" data-act="copy">📋 Copier</button>
+    </div>
+  </div>
+  <div class="fiche">
+    <div class="printhead"><h2 style="margin:0">Fiche d'équipe · Blaise Robotics 2026-2027</h2></div>
+    <section class="panel"><h3 class="noprint">🗂 L'organigramme</h3><canvas id="orgCv" width="1600" height="900" aria-label="Organigramme de l'équipe"></canvas></section>
+    <section class="panel">
+      <h3>🧭 Le chef d'équipe : ${chef() ? esc(chef().prenom) : "—"}</h3>
+      <p>${S.chef.pourquoi.trim() ? esc(S.chef.pourquoi) : `<span class="muted">Pas encore de justification.</span>`}</p>
+    </section>
+    <section class="panel">
+      <h3>🧩 La répartition des rôles</h3>
+      <table class="otable"><thead><tr><th>Rôle</th><th>Titulaire</th><th>Adjoint</th><th>Ce que l'on rend</th></tr></thead><tbody>
+        ${rolesRows.map(r => `<tr><td><span class="pill" style="--c:${r.couleur}">${r.icone} ${esc(r.nom)}</span></td><td><b>${tit(r.id) ? esc(prenom(tit(r.id))) : "—"}</b></td><td>${adj(r.id) ? esc(prenom(adj(r.id))) : "—"}</td><td class="small">${(r.livrables.length ? r.livrables : r.missions).map(esc).join(" · ")}</td></tr>`).join("")}
+      </tbody></table>
+    </section>
+    <section class="panel"><h3>🎤 Le plan de l'oral (${fmtS(D.dureeOral)})</h3>${oralHTML()}</section>
+  </div>`;
+  drawOrg($("#orgCv"));
+}
+ACT.goto = t => go(+t.dataset.v);
+ACT.orgPng = async () => { const cv = document.createElement("canvas"); await drawOrg(cv); dlCanvas(cv, `organigramme-${slug(teamName())}.png`); };
+ACT.print = () => window.print();
+ACT.copy = async () => { try{ await navigator.clipboard.writeText($("#snip").textContent); $("#msg").className = "msg ok"; $("#msg").textContent = "✓ Ligne copiée."; }catch(e){ const r = document.createRange(); r.selectNodeContents($("#snip")); getSelection().removeAllRanges(); getSelection().addRange(r); } };
+ACT.prof = () => {
+  const P = planOral();
+  const out = {
+    type:"blaise-equipe-prof", version:1, date:new Date().toISOString().slice(0, 10),
+    equipe:teamName(), classe:S.classe.trim(), devise:S.devise.trim(), mixte:S.mixte, tous3e:S.tous3e,
+    chef:chef()?.prenom || "", pourquoiChef:S.chef.pourquoi.trim(),
+    membres:M().map(m => ({ prenom:m.prenom.trim(), principaux:allRoles().filter(r => tit(r.id) === m.id).map(r => r.nom), adjoint:allRoles().filter(r => adj(r.id) === m.id).map(r => r.nom), quizTop3:top3(m.id).map(id => roleById(id).nom) })),
+    roles:allRoles().map(r => ({ role:r.nom, titulaire:tit(r.id) ? prenom(tit(r.id)) : "", adjoint:adj(r.id) ? prenom(adj(r.id)) : "" })),
+    oral:P.map(p => ({ partie:p.titre, duree:p.duree, eleves:p.sp.map(prenom) })),
+    controle:checks().map(c => ({ point:c.txt, ok:c.ok, conseil:c.conseil })),
+    concours:{ nom:teamName(), classe:S.classe.trim(), membres:M().map(m => m.prenom.trim()).filter(Boolean).join(", ") }
+  };
+  dlBlob(new Blob([JSON.stringify(out, null, 2)], { type:"application/json" }), `equipe-${slug(teamName())}-pour-le-prof.json`);
+};
+window.addEventListener("beforeprint", () => { const cv = $("#orgCv"); if (cv) cv.style.width = ""; });
+
+/* ================= en-tête : sauvegarde ================= */
+$("#hSave").onclick = e => { e.preventDefault(); dlBlob(new Blob([JSON.stringify({ type:"blaise-equipe-sauvegarde", ...S })], { type:"application/json" }), `sauvegarde-${slug(teamName())}.json`); };
+$("#hLoad").onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+  try{
+    const o = JSON.parse(await f.text());
+    if (o.type === "blaise-equipe-prof") return alert("Ce fichier est le fichier « pour le professeur » (sans photos). Ouvrez plutôt le fichier « sauvegarde-… .json ».");
+    if (o.type !== "blaise-equipe-sauvegarde" || o.v !== 1) throw 0;
+    delete o.type; S = merge(o); save(); render();
+  }catch(err){ alert("Ce fichier n'est pas une sauvegarde de l'appli « Notre équipe »."); }
+};
+$("#hNew").onclick = e => {
+  e.preventDefault();
+  if (!confirm("Effacer tout le travail de l'équipe sur ce poste, pour une nouvelle équipe ?\n\nPensez d'abord à cliquer sur « 💾 Sauvegarder » si vous voulez le garder.")) return;
+  S = blank(); save(); render(); window.scrollTo({ top:0 });
+};
+
+/* ================= démarrage ================= */
+$("#appTitle").textContent = D.titre;
+$("#appEd").textContent = D.edition;
+$("#backLink").href = D.lienRetour;
+render();
+</script>
+</body>
+</html>
